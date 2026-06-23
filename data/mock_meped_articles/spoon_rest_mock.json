@@ -1,0 +1,11 @@
+﻿{
+  "article_id": "MEPED-MOCK-001",
+  "system_name": "SPOON REST MOCK",
+  "object_type": "Radar",
+  "data": {
+    "RTRD-001": "VHF",
+    "RTRD-002": "Horizontal",
+    "RTRD-003": 250,
+    "RTRD-004": "Parabolic Array"
+  }
+}

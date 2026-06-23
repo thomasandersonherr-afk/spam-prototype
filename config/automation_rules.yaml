@@ -1,0 +1,16 @@
+﻿rules:
+  - name: structured_known_property_auto_approve
+    source_type: structured
+    property_status: approved
+    minimum_confidence: 0.95
+    action: auto_approve
+
+  - name: unstructured_known_property_review
+    source_type: unstructured
+    property_status: approved
+    minimum_confidence: 0.70
+    action: human_review
+
+  - name: new_candidate_property_review
+    property_status: candidate
+    action: human_review

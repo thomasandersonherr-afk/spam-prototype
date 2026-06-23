@@ -1,0 +1,13 @@
+﻿sources:
+  MEPED:
+    source_type: structured
+    enabled: true
+    adapter: mock_meped
+    description: Synthetic structured article source.
+
+  MOCK_REPORT_STREAM:
+    source_type: unstructured
+    enabled: true
+    adapter: mock_report_folder
+    lookback_hours: 24
+    description: Synthetic unstructured report source.

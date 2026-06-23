@@ -1,0 +1,13 @@
+﻿export_id: grim_jsonl
+format: jsonl
+description: Synthetic GRIM-ready RAG export.
+object_types:
+  - Radar
+  - Launcher
+
+include:
+  object_summary: true
+  properties: true
+  relationships: true
+  source_traceability: true
+  confidence: true

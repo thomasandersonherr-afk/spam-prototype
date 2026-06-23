@@ -1,0 +1,127 @@
+﻿object_types:
+  Radar:
+    description: Synthetic radar object type for prototype only.
+    allowed_properties:
+      - rf_band
+      - polarization
+      - max_range_km
+      - antenna_type
+      - simultaneous_track_capacity
+
+  Launcher:
+    description: Synthetic launcher object type for prototype only.
+    allowed_properties:
+      - missile_type
+      - launcher_count
+      - mobility
+
+  ThreatSystem:
+    description: Synthetic parent threat system type for prototype only.
+    allowed_properties:
+      - system_role
+      - mobility
+
+properties:
+  rf_band:
+    data_dictionary_id: RTRD-001
+    display_name: RF Band
+    value_type: string
+    status: approved
+    aliases:
+      - frequency band
+      - operating band
+      - RF
+
+  polarization:
+    data_dictionary_id: RTRD-002
+    display_name: Polarization
+    value_type: string
+    status: approved
+    aliases:
+      - pol
+      - radar polarization
+
+  max_range_km:
+    data_dictionary_id: RTRD-003
+    display_name: Max Range
+    value_type: number
+    unit: km
+    status: approved
+    aliases:
+      - detection range
+      - max detection range
+      - range
+
+  antenna_type:
+    data_dictionary_id: RTRD-004
+    display_name: Antenna Type
+    value_type: string
+    status: approved
+    aliases:
+      - antenna
+      - array type
+
+  simultaneous_track_capacity:
+    data_dictionary_id: RTRD-005
+    display_name: Simultaneous Track Capacity
+    value_type: integer
+    unit: targets
+    status: candidate
+    aliases:
+      - track capacity
+      - track while scan capacity
+      - simultaneous tracks
+
+  missile_type:
+    data_dictionary_id: RTRD-006
+    display_name: Missile Type
+    value_type: string
+    status: approved
+    aliases:
+      - interceptor type
+      - round type
+
+  launcher_count:
+    data_dictionary_id: RTRD-007
+    display_name: Launcher Count
+    value_type: integer
+    unit: launchers
+    status: approved
+    aliases:
+      - launcher quantity
+      - launcher number
+
+  mobility:
+    data_dictionary_id: RTRD-008
+    display_name: Mobility
+    value_type: string
+    status: approved
+    aliases:
+      - movement type
+      - platform mobility
+
+  system_role:
+    data_dictionary_id: RTRD-009
+    display_name: System Role
+    value_type: string
+    status: approved
+    aliases:
+      - mission role
+      - role
+
+relationships:
+  cues:
+    description: Source object provides cueing information to target object.
+    allowed_source_types:
+      - Radar
+    allowed_target_types:
+      - Radar
+      - Launcher
+
+  part_of:
+    description: Source object is part of a larger system.
+    allowed_source_types:
+      - Radar
+      - Launcher
+    allowed_target_types:
+      - ThreatSystem

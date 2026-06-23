@@ -1,0 +1,45 @@
+﻿export_id: sysml_basic_threat_model
+format: sysml
+description: Basic synthetic SysML-style export.
+package_name: ThreatSystems
+
+object_types:
+  - Radar
+  - Launcher
+
+object_mappings:
+  Radar:
+    sysml_kind: part_def
+    sysml_type_name: Radar
+
+  Launcher:
+    sysml_kind: part_def
+    sysml_type_name: Launcher
+
+property_mappings:
+  rf_band:
+    sysml_kind: attribute
+    sysml_name: rfBand
+    value_type: String
+
+  polarization:
+    sysml_kind: attribute
+    sysml_name: polarization
+    value_type: String
+
+  max_range_km:
+    sysml_kind: attribute
+    sysml_name: maxRangeKm
+    value_type: Real
+    unit: km
+
+  antenna_type:
+    sysml_kind: attribute
+    sysml_name: antennaType
+    value_type: String
+
+  simultaneous_track_capacity:
+    sysml_kind: attribute
+    sysml_name: simultaneousTrackCapacity
+    value_type: Integer
+    unit: targets

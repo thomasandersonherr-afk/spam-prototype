@@ -1,0 +1,14 @@
+﻿export_id: customer_b_object_json
+format: json
+description: Synthetic customer JSON export.
+object_types:
+  - Radar
+  - Launcher
+
+include:
+  object_id: true
+  object_name: true
+  object_type: true
+  properties: true
+  relationships: true
+  source_assertions: true

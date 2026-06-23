@@ -1,0 +1,24 @@
+﻿export_id: customer_a_radar_csv
+format: csv
+description: Synthetic customer CSV export.
+object_types:
+  - Radar
+
+fields:
+  - column_name: Object ID
+    source: object.id
+
+  - column_name: System Name
+    source: object.name
+
+  - column_name: Object Type
+    source: object.type
+
+  - column_name: RF Band
+    source: properties.rf_band
+
+  - column_name: Polarization
+    source: properties.polarization
+
+  - column_name: Max Range KM
+    source: properties.max_range_km

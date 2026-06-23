@@ -1,0 +1,5 @@
+﻿Synthetic unclassified report.
+
+The FLAT FACE MOCK radar was referenced in a training scenario.
+The report notes a possible detection range of 190 kilometers, which differs from the previously structured value.
+This should be treated as a candidate update requiring analyst review.

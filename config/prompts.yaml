@@ -1,0 +1,13 @@
+﻿prompts:
+  extract_candidates_v1:
+    description: Extract candidate object, property, and relationship updates from synthetic unstructured reports.
+    model_mode: candidate_extraction
+    instructions: |
+      You are extracting candidate updates from a synthetic unclassified report.
+
+      Rules:
+      - Prefer existing objects and properties.
+      - Do not create official ontology properties.
+      - If no existing property fits, propose a candidate property.
+      - Every proposed update must include an evidence span.
+      - Output strict JSON only.

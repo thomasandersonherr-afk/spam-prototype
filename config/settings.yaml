@@ -1,0 +1,15 @@
+﻿app:
+  name: SPAM Prototype
+  environment: local
+  database_path: data/spam_mock.sqlite3
+
+llm:
+  provider: mock
+  base_url: http://localhost:8080
+  model: mock-model
+  temperature: 0.1
+
+paths:
+  mock_meped_articles: data/mock_meped_articles
+  mock_reports: data/mock_reports
+  outputs: outputs

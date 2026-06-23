@@ -1,0 +1,16 @@
+streamlit
+pydantic
+pydantic-settings
+PyYAML
+Jinja2
+pandas
+SQLAlchemy
+pytest
+pytest-cov
+httpx
+python-dotenv
+rapidfuzz
+networkx
+typer
+rich
+watchdog

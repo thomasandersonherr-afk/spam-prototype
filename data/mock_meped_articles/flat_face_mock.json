@@ -1,0 +1,11 @@
+﻿{
+  "article_id": "MEPED-MOCK-002",
+  "system_name": "FLAT FACE MOCK",
+  "object_type": "Radar",
+  "data": {
+    "RTRD-001": "E/F-band",
+    "RTRD-002": "Vertical",
+    "RTRD-003": 180,
+    "RTRD-004": "Planar Array"
+  }
+}

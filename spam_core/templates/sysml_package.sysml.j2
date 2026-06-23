@@ -1,0 +1,11 @@
+﻿package {{ package_name }} {
+
+{% for obj in objects %}
+  part {{ obj.safe_name }} : {{ obj.object_type }} {
+{% for prop_name, prop_value in obj.properties.items() %}
+    attribute {{ prop_name }} = "{{ prop_value }}";
+{% endfor %}
+  }
+
+{% endfor %}
+}
